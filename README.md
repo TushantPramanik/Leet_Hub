@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/TushantPramanik/Leet_Hub/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/TushantPramanik/Leet_Hub/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/TushantPramanik/Leet_Hub/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TushantPramanik/Leet_Hub/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/TushantPramanik/Leet_Hub/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/TushantPramanik/Leet_Hub/tree/master/0033-search-in-rotated-sorted-array) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/TushantPramanik/Leet_Hub/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TushantPramanik/Leet_Hub/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/TushantPramanik/Leet_Hub/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/TushantPramanik/Leet_Hub/tree/master/0042-trapping-rain-water) |
@@ -275,4 +277,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/TushantPramanik/Leet_Hub/tree/master/0509-fibonacci-number) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/TushantPramanik/Leet_Hub/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
